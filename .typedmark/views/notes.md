@@ -1,10 +1,10 @@
 ---
-specification_version: 0.1.0
+specification_version: 0.5.0
 view: notes
 label: Notes
 description: Every note by title.
 query:
-  specification_version: 0.1.0
+  specification_version: 0.5.0
   note_types: [note]
   select:
     - {kind: field, field: title, as: title}
@@ -18,4 +18,4 @@ presentation:
     - {column: path, label: Path}
 ---
 
-A saved view that `bun src/cli.ts view <collection> notes` prints.
+A saved view that `bun src/cli.ts view <collection> notes --schemas <directory>` prints.

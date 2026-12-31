@@ -1,5 +1,5 @@
 ---
-specification_version: 0.1.0
+specification_version: 0.5.0
 extensions:
   typedmark:queries: 0.1.0
   typedmark:systems: 0.1.0
@@ -7,7 +7,7 @@ extensions:
 name: "@developassion/typedmark-example"
 label: TypedMark Example
 description: Minimal reusable TypedMark system for conformance exercises.
-version: 0.1.0
+version: 0.5.0
 publisher:
   name: DeveloPassion
 license: MIT
