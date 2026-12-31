@@ -30,5 +30,5 @@ bun TypedMark/src/cli.ts upgrade my-notes --schemas TypedMarkSpecification/schem
 The collection then works as a new one does, but still names version `0.1.0` as
 its source.
 
-See the [0.1.0 exercise record](evidence/0.1.0.md) for the exact revisions and
-observed validation outcomes.
+See the exercise records of [0.5.0](evidence/0.5.0.md) and
+[0.1.0](evidence/0.1.0.md) for the exact revisions and observed validation outcomes.
